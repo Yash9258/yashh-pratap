@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Event Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+       <img src="assets/corner.jpg" class="manit-logo" alt="Corner Logo">
+  
+    <div class="container">
+        <!-- Top logo -->
+        <img src="assets/hero-top.jpg" class="vision-logo" alt="Top Logo">
+
+        <h2>College Event Feedback Form</h2>
+
+        <form id="feedbackForm">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Rating (1 to 5):</label>
+            <select id="rating">
+                <option value="">Select rating</option>
+                <option value="1">1 - Poor</option>
+                <option value="2">2 - Fair</option>
+                <option value="3">3 - Good</option>
+                <option value="4">4 - Very Good</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+
+            <label>Feedback:</label>
+            <textarea id="feedback" placeholder="Write your feedback..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
